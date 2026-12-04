@@ -1,0 +1,241 @@
+/* General Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: white;
+}
+/* Header Styling */
+
+header {
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: gold;
+    font-size: 35px;
+}
+
+/* Navigation Styling */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: gold;
+}
+/* Main Content Styling */
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    color: gold;
+    font-size: 28px;
+    text-align: center;
+}
+
+h3 {
+    color: #D4AF37;
+    font-size: 22px;
+}
+
+p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+}
+/* Product Section Styling */
+
+section {
+    margin-bottom: 40px;
+}
+
+section div {
+    background-color: #222222;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+section img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+/* Button Styling */
+
+button {
+    background-color: #D4AF37;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/* Link Styling */
+
+a {
+    color: gold;
+}
+
+a:hover {
+    color: white;
+}
+/* Details and Summary Styling */
+
+details {
+    background-color: #222222;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 600px;
+}
+
+summary {
+    background: linear-gradient(135deg, #D4AF37, #FFD700);
+    color: black;
+    padding: 15px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    list-style: none;
+    transition: 0.3s;
+}
+
+summary:hover {
+    background: white;
+    transform: scale(1.03);
+    box-shadow: 0 0 12px gold;
+}
+
+details[open] summary {
+    margin-bottom: 20px;
+}
+/* Form Styling */
+
+form {
+    background-color: #222222;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+label {
+    color: gold;
+    font-size: 16px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid gold;
+    border-radius: 5px;
+    background-color: #111111;
+    color: white;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+/* Footer Styling */
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: gold;
+    font-size: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px;
+}
+
+.social-icons img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* Golden Border Below Navigation */
+
+header {
+    border-bottom: 3px solid #D4AF37;
+}
